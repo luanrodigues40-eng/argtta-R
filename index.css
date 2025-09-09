@@ -1,0 +1,58 @@
+/* sempre que chamamos uma tag pelo id, adicionamos o sinal de "#" no inicio */
+p{
+    color: blueviolet;
+}
+#pepetinha{
+    color: red;
+}
+/* sempre que chamamos uma tag pela classe, adicionamos o sinal de ".#" no inicio */
+body{
+/* altera a cor de fundo do site */
+    background-color: black;
+    /* insere uma imagem no fundo do site */
+    background-image: url(https://i.pinimg.com/736x/cf/a5/99/cfa5990ece8d6e88cf6da27b105ba8b8.jpg);
+    /* faz com que a imagem não repita */
+    background-repeat: no-repeat;
+    /* faz com que a imagem cubra todo o espaço do site */
+    background-size: cover;
+}
+.titulo{
+    /* adiciona um sublinhado ao texto */
+    text-decoration: underline;
+    /* altera o tamanho da fonte, medidas em (px,rem)
+    */
+    font-size: 3rem;
+    /* seleciona a familia da fonte */
+    font-family: Arial, Helvetica, sans-serif;
+    /* altera o nivel de negrito da fonte */
+    font-weight: 400;
+
+}
+
+img{
+/* Altera a altura da imagem */
+height:100% ;
+/* altera a largura da imagem */
+width:100%;
+}
+ul{
+/* altera o estilo de lista */
+list-style: none;
+display: flex;
+li{
+    /* cria um espaço interno */
+   padding: 10px;
+   /* altera o arredondamento dos itens */
+   border-radius: 10px;
+   /* altera a cor de fundo */
+ background-color: aqua(39,130,39);
+   /* cria um espaço entre itens */
+   gap: 10px;
+
+    a{
+         /* altera a cor da fonte */
+    color: black;
+        text-decoration: none;
+    }
+}
+}
